@@ -100,7 +100,8 @@ aPS3e支持外接的游戏手柄，如果发现按键没有被aPS3e自动识别�
 请到https://github.com/aenu1/aps3e/issues 提交你的建议。我们能力有限，不可能马上满足，但是也许有机会。
 
 6.Play商店里的aPS3e显示不兼容我的设备，帮帮我！
-你可以尝试安装github的APK版，https://github.com/aenu1/aps3e/releases.但请注意，谷歌会自动判断你的硬件是否符合aPS3e的最低要求，你的设备大概率无法正常运行aPS3e.
+你可以尝试安装github的APK版，https://github.com/aenu1/aps3e/releases.
+但请注意，谷歌会自动判断你的硬件是否符合aPS3e的最低要求，你的设备大概率无法正常运行aPS3e.
 
 7.我看到很多演示aPS3e可以运行某个游戏，但是我的手机不行？运行aPS3e的最佳硬件是什么？
 目前移动端GPU BUG较多，请使用自定义驱动或等待后续解决.
