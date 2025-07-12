@@ -103,3 +103,6 @@ FAQ
 
  7.I saw many videos that aPS3e can run a certain game, but my phone can't? What is the best hardware to run aPS3e?
 > Currently there are a lot of GPU bugs on mobile, please use a custom driver or wait for a later solution.
+
+8. After update from Playstore, the games I used to be able to play no longer work properly!
+> You can uninstall the Playstore version, obtain the old version of the apk from github, and wait for future updates.
