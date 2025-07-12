@@ -95,7 +95,7 @@ FAQ
  4. aPS3e can't running *** game/crashes while running, please solve it!
 >  Ok, please be patient and wait for a subsequent update to detect any improvements. If you have time, please submit your findings at https://github.com/aenu1/aps3e/issues. Note, please be sure to submit your hardware information, Android version, aPS3e version, 3rd party driver version, and the name or number of the game. Without the above information, we will not be able to look further into the bug you submitted and the issue will be closed.
 
- 5.I would like to add *** features!
+ 5. I would like to add *** features!
 >  Please go to https://github.com/aenu1/aps3e/issues to submit your suggestion. We are limited in our ability to accommodate them right away, but there may be an opportunity.
 
  6. aPS3e in the Play Store shows incompatibility with my device, help me!
@@ -104,5 +104,5 @@ FAQ
  7.I saw many videos that aPS3e can run a certain game, but my phone can't? What is the best hardware to run aPS3e?
 > Currently there are a lot of GPU bugs on mobile, please use a custom driver or wait for a later solution.
 
-8. After update from Playstore, the games I used to be able to play no longer work properly!
+ 8. After update from Playstore, the games I used to be able to play no longer work properly!
 > You can uninstall the Playstore version, obtain the old version of the apk from github, and wait for future updates.
