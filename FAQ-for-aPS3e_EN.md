@@ -5,7 +5,7 @@ FAQ
  1. Where is the game? I downloaded aPS3e, but I can't find the games!
 > aPS3e is only an emulator, it does not come with any games. You must provide your own legally obtained game files.
 
- 2. aPS3e supports those file formats?
+ 2. What formats does aPS3e support?
 > Currently you can backup your PS3 game discs to PKG/ISO or folder formats, all of which are supported by aPS3e. Please note that you can only backup your purchased PS3 games, any other actions are against copyright laws.
 
  3.Where can I get PS3 games in PKG/ISO or folder format.
