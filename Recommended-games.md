@@ -1,3 +1,3 @@
-The following games are reported to run normally on most devices.
+The following games are known to run properly on specific devices.
 
-NPHB00502 THE KING OF FIGHTERS XIII 
+NPHB00502 THE KING OF FIGHTERS XIII -- anbernic RGCube/RG406V
