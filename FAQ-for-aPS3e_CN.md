@@ -30,7 +30,7 @@ FAQ
 > aPS3e不存在带有广告的版本，如果你下载的aPS3e显示广告，请删除它，它被篡改了。除了自愿购买aPS3e Premium的捐助以外，aPS3e项目不存在任何付费选项。
 
 10.我想要一个RPCS3的libretro core!
-嗯，aenu的确在安卓端进行了移植尝试。但是效果不太理想。以我们的理解，目前的问题是：RPCS3无法执行单帧，因此需要调取系统级window来创建VkSurfaceKHR，这个系统级调取Libretro API并不提供。所以如果制作基于RPCS3的libretro core，要么改写RPCS3使它支持单帧执行，要么改写libretro API开放系统级window调用，这两条路径都超出了我们的能力范围。所以计划暂搁。如果你有好的实现方法，联系我们！
+> 嗯，aenu的确在安卓端进行了移植尝试。但是效果不太理想。以我们的理解，目前的问题是：RPCS3无法执行单帧，因此需要调取系统级window来创建VkSurfaceKHR，这个系统级调取Libretro API并不提供。所以如果制作基于RPCS3的libretro core，要么改写RPCS3使它支持单帧执行，要么改写libretro API开放系统级window调用，这两条路径都超出了我们的能力范围。所以计划暂搁。如果你有好的实现方法，联系我们！
 
 ***
 
