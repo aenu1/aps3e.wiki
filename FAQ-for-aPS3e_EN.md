@@ -29,7 +29,7 @@ FAQ
  9. Does aPS3e have ads?
 > There is no version of aPS3e that contains ads. If the aPS3e you downloaded displays ads, please delete it, as it has been hacked. Apart from voluntary donations for aPS3e Premium, there are no paid options for the aPS3e project.
 
-10. I want an RPCS3 libretro core!
+ 10. I want an RPCS3 libretro core!
 > Well, aenu did try to port it to libretro for Android. However, the results were not ideal. Since the Libretro API requires single-frame execution, this is very difficult to implement in RPCS3, and the time cost of implementation may be extremely high, which is beyond our capabilities. So the plan is on hold for now. If you are willing to help, please contact us!
 
 
@@ -86,7 +86,7 @@ FAQ
  Error related
 
  1. I can't run aPS3e! It's not that I can't run the game, but I can't run the emulator itself.
- > This issue only occurs on some Snapdragon 6xx devices, so please wait for a solution as the developer does not have any devices on hand for testing.
+> This issue only occurs on some Snapdragon 6xx devices, so please wait for a solution as the developer does not have any devices on hand for testing.
 
  2. When I run the game, it gets stuck at SPU buffer completion and cannot continue.
 >  This issue only occurs on armv9/armv9.2 architectures (except for Snapdragon 8E) and requires a change in the settings to
