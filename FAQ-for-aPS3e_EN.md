@@ -6,7 +6,7 @@ FAQ
 > aPS3e is only an emulator, it does not come with any games. You must provide your own legally obtained game files.
 
  2. What formats does aPS3e support?
-> Currently you can backup your PS3 game discs to PKG/ISO or folder formats, all of which are supported by aPS3e. Please note that you can only backup your purchased PS3 games, any other actions are against copyright laws.
+> Currently, you can back up your PS3 game discs to PKG/ISO format, which is supported by aPS3e. (aPS3e also supports folder format, but this is not recommended as you will need to manually move the game directory to the config/games directory.) Please note that you can only back up PS3 games that you have purchased yourself. Any other actions are in violation of copyright law.
 
  3.Where can I get PS3 games in PKG/ISO or folder format.
 > You must legally own the PS3 game in order to make a digital copy of this game. aPS3e can only run legal copies of the game. So if you find a game at NoPayStation that you do not own, please do not download it.
@@ -24,10 +24,13 @@ FAQ
 > There is no difference between the APK version and the aPS3e on the Play Store, and there won't be any difference in the future. The APK version is provided only to serve users who cannot use the Play Store.
 
  8. My antivirus engine reports that the aPS3e APK has a virus!
-> If your APK is from an unknown source, beware. Be sure to get the aPS3e app from the Google Play Store or the address provided on the official website https://aenu.cc/aps3e/. Any other domains (e.g. aps3e.org aps3e.com, aps3eapk.com ...etc.) are irrelevant to us. In particular, we have received reports that aPS3e is misreported by ikarus, and we are still following up on this issue, but all antivirus software except ikarus is working fine. If you have any doubts, you can stop using aPS3e temporarily until the problem is fixed. Again, aPS3e is open source and has passed the strict audit of Google Play Store, it is a legal and safe free app.
+> If the source of your APK is unknown, please be cautious. Please ensure that you obtain the aPS3e app from the Google Play Store or the official website https://aenu.cc/aps3e/. Any other domains (such as aps3e.org, aps3e.com, etc.) are not affiliated with us. Additionally, we have received reports that a very small number of antivirus programs may falsely flag aPS3e. Please ensure you obtain aPS3e from a reliable source! We reiterate that aPS3e is open-source and has passed Google Play Store's rigorous review process, making it a legitimate, safe, and free app.
 
  9. Does aPS3e have ads?
 > There is no version of aPS3e that contains ads. If the aPS3e you downloaded displays ads, please delete it, as it has been hacked. Apart from voluntary donations for aPS3e Premium, there are no paid options for the aPS3e project.
+
+10. I want an RPCS3 libretro core!
+> Well, aenu did try to port it to libretro for Android. However, the results were not ideal. Since the Libretro API requires single-frame execution, this is very difficult to implement in RPCS3, and the time cost of implementation may be extremely high, which is beyond our capabilities. So the plan is on hold for now. If you are willing to help, please contact us!
 
 
 ***
@@ -42,7 +45,7 @@ FAQ
 > Main menu, Settings > Video Settings > (at the bottom of the menu) Vulkan > tick "Use Custom Driver" > "Custom Driver Library Path" to select the driver file.
 
  3. Why is my "Use custom driver" option not ticked?
-> Unfortunately, your hardware does not support third-party drivers. The only solution is to replace the hardware.
+> Unfortunately, only some devices currently support the driver. Please wait for future updates or replace your device.
 
  4. PKG does not run after installation!
 > You may also need to install the RAP file (Main Menu:Install RAP/PKG file). It is also possible that the game is not yet supported, please be patient.
@@ -54,7 +57,7 @@ FAQ
 > If you have a legal copy, you can try to use a conversion tool to convert the ISO to folder format, please search for yourself.
 
  7.Where do I put the folder format game?
-> Place the games in folder format into the Android\data\aenu.aps3e\files\aps3e\config\games directory, and run it when the game icon appears after the Main Menu: Refresh List.
+> Please use the built-in file manager to copy the file to the aPS3e:config/games directory. After refreshing the list on the main menu, the game icon will appear and you can run it.
 
  8.How to use the game upgrade and DLC?
 > Currently, games in PKG and folder format support direct installation of PKG upgrades or DLC. games in ISO format do not support installation of DLC or upgrades at this time.
@@ -72,9 +75,10 @@ FAQ
 > aPS3e supports external gamepad, if you find that the buttons are not automatically recognised by aPS3e, you can enter the "Main Menu: Key Mapping" to set it.
 
  13.How to add custom settings for games?
- > Long press the game in the game selection interface, a pop-up menu will appear, edit the custom configuration.
+> Long press the game in the game selection interface, a pop-up menu will appear, edit the custom configuration.
 
-
+ 14. Why is my game icon greyed out and unable to run?
+> This is an unencrypted game. If it is in PKG format, please install the RAP file; if it is in ISO format, it needs to be converted (see 6); if it is in folder format, you need to import the key. We are unable to provide further support for these operations, so please search for information yourself.
 
 ***
 
@@ -84,13 +88,12 @@ FAQ
  1. I can't run aPS3e! It's not that I can't run the game, but I can't run the emulator itself.
  > This issue only occurs on some Snapdragon 6xx devices, so please wait for a solution as the developer does not have any devices on hand for testing.
 
- 2. When I run the game it gets stuck at buffer completion and I can't continue.
+ 2. When I run the game, it gets stuck at SPU buffer completion and cannot continue.
 >  This issue only occurs on armv9/armv9.2 architectures (except for Snapdragon 8E) and requires a change in the settings to
  Core settings> use LLVM CPU, just select cortex-x1 or cortex-a55.
 
  3. The game runs very slowly, how can I run it smoothly?
 >  The current Android hardware is not good enough to run the big games on PS3 smoothly, if you want to improve the game performance, you can try to change different third-party drivers, or repeatedly fine-tune the settings of aPS3e. If these means have no effect, then you can only update your hardware or wait for future updates.
-
 
  4. aPS3e can't running *** game/crashes while running, please solve it!
 >  Ok, please be patient and wait for a subsequent update to detect any improvements. If you have time, please submit your findings at https://github.com/aenu1/aps3e/issues. Note, please be sure to submit your hardware information, Android version, aPS3e version, 3rd party driver version, and the name or number of the game. Without the above information, we will not be able to look further into the bug you submitted and the issue will be closed.
@@ -105,4 +108,4 @@ FAQ
 > Currently there are a lot of GPU bugs on mobile, please use a custom driver or wait for a later solution.
 
  8. After update from Playstore, the games I used to be able to play no longer work properly!
-> You can uninstall the Playstore version, obtain the old version of the apk from github, and wait for future updates.
+> After updating the app, some default settings may change. Please reset the settings to default and then adjust them again. If this does not work, you can temporarily uninstall the Play Store version, obtain an older version of the APK from GitHub, and wait for future updates.
