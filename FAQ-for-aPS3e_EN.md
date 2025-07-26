@@ -32,6 +32,16 @@ FAQ
  10. I want an RPCS3 libretro core!
 > Well, aenu did try to port it to libretro for Android. However, the results were not ideal. Since the Libretro API requires single-frame execution, this is very difficult to implement in RPCS3, and the time cost of implementation may be extremely high, which is beyond our capabilities. So the plan is on hold for now. If you are willing to help, please contact us!
 
+ 11. I have an idea. How can I contact you?  
+> If your question remains unanswered after reading this FAQ, you may send an email to sonew1987(AT)gma(0)il(DOT)com. However, please note that any meaningless or copyright-infringing questions will be ignored, and even meaningful questions that do not violate copyright laws may not receive a response. After all, we cannot afford to hire customer service staff; there is only one person handling everything.
+
+ 12. I can't join the Discord channel! Let me in!  
+> The Discord channel for aPS3e is used to select beta testers and is no longer open to the public. If you really want to join, please answer the questions required before joining carefully, do not use a newly registered account, and wait patiently.
+
+ 13. How can I become an alpha tester?  
+> We are no longer recruiting alpha testers.
+
+
 
 ***
 
