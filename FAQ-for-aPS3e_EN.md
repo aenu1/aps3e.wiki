@@ -90,6 +90,9 @@ FAQ
  14. Why is my game icon greyed out and unable to run?
 > This is an unencrypted game. If it is in PKG format, please install the RAP file; if it is in ISO format, it needs to be converted (see 6); if it is in folder format, you need to import the key. We are unable to provide further support for these operations, so please search for information yourself.
 
+ 15. Can you add translations in XXX languages? I don't understand English/Chinese.
+> Currently, all translations are machine translations, and our foreign language skills are poor. If you can contribute your translations at https://github.com/aenu1/aps3e/tree/main/app/src/main/res, we will add them as soon as possible. Otherwise, please be patient and wait.
+
 ***
 
 
